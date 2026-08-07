@@ -37,6 +37,12 @@ Na implementação, costumo separar responsabilidades entre controllers, serviç
 - Organização de código legado e evolução incremental.
 - Deploy e manutenção de aplicações em ambiente Linux.
 
+## Por dentro da engenharia
+
+Além dos estudos de caso, organizei uma seleção curta de [decisões técnicas e amostras de código](AMOSTRAS.md). São exemplos independentes, baseados em padrões utilizados nos projetos, que mostram como trabalho com autorização, isolamento de dados, processamento assíncrono, testes e experiência mobile.
+
+O objetivo dessa seção é tornar visível não apenas **o que** foi construído, mas também **como** penso a implementação e a manutenção do software.
+
 ## Disponibilidade do código
 
 Os repositórios completos não são públicos porque representam sistemas reais. Em uma conversa técnica, posso:
