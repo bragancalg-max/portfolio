@@ -21,12 +21,14 @@ Minha experiência é principalmente com aplicações web em **PHP, Laravel, Jav
 
 ## Projetos no ar
 
-Alguns desses trabalhos podem ser conhecidos pela parte pública. Os links abaixo levam aos sites em produção; painéis, dados e rotinas internas continuam com acesso restrito.
+Esses projetos possuem uma frente pública e uma aplicação voltada à operação. Os links abaixo mostram as duas partes em produção. Funcionalidades protegidas e dados reais continuam exigindo autenticação.
 
-- [LBX Comex](https://lbxcomex.com.br)
-- [LuxAgro](https://luxagro.com.br)
-- [PPT Oficial](https://pptoficial.com.br)
-- [Juliana Martins Studio](https://sbjulianamartins.com.br)
+| Projeto | Site | Aplicação |
+| --- | --- | --- |
+| LuxAgro | [luxagro.com.br](https://luxagro.com.br) | [Conhecer o LuxOS](https://sistema.luxagro.com.br) |
+| LBX Comex | [lbxcomex.com.br](https://lbxcomex.com.br) | [Conhecer o sistema](https://sistema.lbxcomex.com.br) |
+| PPT Oficial | [pptoficial.com.br](https://pptoficial.com.br) | [Conhecer o sistema](https://sistema.pptoficial.com.br) |
+| Juliana Martins Studio | [sbjulianamartins.com.br](https://sbjulianamartins.com.br) | [Conhecer a agenda](https://agenda.sbjulianamartins.com.br) |
 
 ## Como eu penso um projeto
 

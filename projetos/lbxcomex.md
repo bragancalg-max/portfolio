@@ -8,7 +8,7 @@ O projeto atende uma operação de comércio exterior com duas necessidades dife
 
 ## Projeto online
 
-O site institucional está em produção em [lbxcomex.com.br](https://lbxcomex.com.br). O endereço mostra a frente pública do trabalho; a operação administrativa possui acesso restrito.
+O site institucional está em produção em [lbxcomex.com.br](https://lbxcomex.com.br). Também é possível [conhecer a entrada do sistema administrativo](https://sistema.lbxcomex.com.br); contratos, documentos e dados da operação permanecem protegidos por autenticação.
 
 ## O que foi construído
 

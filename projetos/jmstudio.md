@@ -8,7 +8,7 @@ Agendar um serviço parece simples, mas envolve disponibilidade, cadastro, confi
 
 ## Projeto online
 
-A experiência pública do estúdio está no ar em [sbjulianamartins.com.br](https://sbjulianamartins.com.br). Agenda, clientes e gestão interna seguem protegidos por autenticação.
+A experiência pública do estúdio está no ar em [sbjulianamartins.com.br](https://sbjulianamartins.com.br). A [agenda online](https://agenda.sbjulianamartins.com.br) mostra a jornada de agendamento, enquanto clientes e gestão interna seguem protegidos por autenticação.
 
 ## O que foi construído
 

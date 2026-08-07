@@ -10,7 +10,7 @@ O projeto foi pensado como um ecossistema com uma parte pública e outra adminis
 
 ## Projeto online
 
-O site público está disponível em [pptoficial.com.br](https://pptoficial.com.br). Cadastros, documentos e controles administrativos permanecem em uma área autenticada.
+O site público está disponível em [pptoficial.com.br](https://pptoficial.com.br). A [aplicação da equipe também pode ser conhecida pela tela inicial](https://sistema.pptoficial.com.br), enquanto cadastros, documentos e controles administrativos permanecem autenticados.
 
 ## O que foi construído
 
