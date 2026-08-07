@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Portfólio de desenvolvimento de bragancalg-max</title>
+  <desc id="desc">Capa abstrata em tons escuros e verdes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22c55e"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="1080" cy="70" r="190" fill="#22c55e" opacity=".08"/>
+  <circle cx="1120" cy="320" r="240" fill="#38bdf8" opacity=".07"/>
+  <path d="M760 88h320M760 132h230M760 176h280M760 220h190" stroke="url(#accent)" stroke-width="8" stroke-linecap="round" opacity=".55"/>
+  <rect x="760" y="262" width="160" height="12" rx="6" fill="#22c55e" opacity=".7"/>
+  <text x="72" y="126" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="24" letter-spacing="5">DESENVOLVIMENTO DE SOFTWARE</text>
+  <text x="72" y="198" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700">Portfólio</text>
+  <text x="72" y="254" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="600">@bragancalg-max</text>
+  <rect x="72" y="286" width="430" height="5" rx="2.5" fill="url(#accent)"/>
+</svg>
