@@ -19,9 +19,9 @@ Minha experiência é principalmente com aplicações web em **PHP, Laravel, Jav
 | [PPT Oficial](projetos/pptoficial.md) | Une presença digital e gestão de uma academia de artes marciais | Laravel, PHP, Blade, JavaScript |
 | [JM Studio](projetos/jmstudio.md) | Cuida da jornada de agendamento, atendimento e fidelização de clientes | Laravel, PHP, JavaScript, APIs, PDF |
 
-## Projetos no ar
+## Projetos disponíveis
 
-Esses projetos possuem uma frente pública e uma aplicação voltada à operação. Os links abaixo mostram as duas partes em produção. Funcionalidades protegidas e dados reais continuam exigindo autenticação.
+Esses projetos possuem uma frente pública e uma aplicação voltada à operação. Os links abaixo permitem conhecer as duas partes. Funcionalidades protegidas e dados reais continuam exigindo autenticação.
 
 | Projeto | Site | Aplicação |
 | --- | --- | --- |

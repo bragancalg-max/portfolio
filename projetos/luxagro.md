@@ -10,7 +10,7 @@ O LuxOS nasceu para reunir essa rotina em um único ambiente. A ideia não era s
 
 ## Projeto online
 
-A presença pública da empresa pode ser acessada em [luxagro.com.br](https://luxagro.com.br). O [LuxOS também está em produção](https://sistema.luxagro.com.br), com a experiência inicial disponível para conhecer e os módulos operacionais protegidos por autenticação.
+A presença pública da empresa pode ser acessada em [luxagro.com.br](https://luxagro.com.br). O [LuxOS está pronto e pode ser conhecido pela experiência inicial](https://sistema.luxagro.com.br), enquanto os módulos operacionais permanecem protegidos por autenticação.
 
 ## O que foi construído
 
