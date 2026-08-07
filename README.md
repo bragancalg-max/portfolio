@@ -19,6 +19,15 @@ Minha experiência é principalmente com aplicações web em **PHP, Laravel, Jav
 | [PPT Oficial](projetos/pptoficial.md) | Une presença digital e gestão de uma academia de artes marciais | Laravel, PHP, Blade, JavaScript |
 | [JM Studio](projetos/jmstudio.md) | Cuida da jornada de agendamento, atendimento e fidelização de clientes | Laravel, PHP, JavaScript, APIs, PDF |
 
+## Projetos no ar
+
+Alguns desses trabalhos podem ser conhecidos pela parte pública. Os links abaixo levam aos sites em produção; painéis, dados e rotinas internas continuam com acesso restrito.
+
+- [LBX Comex](https://lbxcomex.com.br)
+- [LuxAgro](https://luxagro.com.br)
+- [PPT Oficial](https://pptoficial.com.br)
+- [Juliana Martins Studio](https://sbjulianamartins.com.br)
+
 ## Como eu penso um projeto
 
 Eu procuro começar pelo fluxo de quem vai usar o sistema. Antes de criar telas, tento entender onde a pessoa perde tempo, quais informações precisa consultar e quais erros precisam ser evitados.

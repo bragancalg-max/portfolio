@@ -8,6 +8,10 @@ Operações de comércio exterior envolvem documentos, prazos, aprovações, cot
 
 O LuxOS nasceu para reunir essa rotina em um único ambiente. A ideia não era somente digitalizar formulários, mas criar uma área de trabalho em que cada pessoa encontrasse rapidamente o que precisava.
 
+## Projeto online
+
+A presença pública da empresa pode ser acessada em [luxagro.com.br](https://luxagro.com.br). Os módulos operacionais do LuxOS exigem autenticação e não são expostos pelo portfólio.
+
 ## O que foi construído
 
 - Gestão de processos e acompanhamento de etapas.

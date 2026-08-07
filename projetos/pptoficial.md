@@ -8,6 +8,10 @@ Uma academia de artes marciais precisa comunicar sua identidade, apresentar moda
 
 O projeto foi pensado como um ecossistema com uma parte pública e outra administrativa, mantendo a experiência de quem conhece a academia separada da rotina interna da equipe.
 
+## Projeto online
+
+O site público está disponível em [pptoficial.com.br](https://pptoficial.com.br). Cadastros, documentos e controles administrativos permanecem em uma área autenticada.
+
 ## O que foi construído
 
 - Site com modalidades, planos, professores, formação e conquistas.

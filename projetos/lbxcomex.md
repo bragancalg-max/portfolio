@@ -6,6 +6,10 @@
 
 O projeto atende uma operação de comércio exterior com duas necessidades diferentes: apresentar os serviços da empresa ao público e oferecer à equipe uma ferramenta para acompanhar contratos, cotações, documentos e resultados.
 
+## Projeto online
+
+O site institucional está em produção em [lbxcomex.com.br](https://lbxcomex.com.br). O endereço mostra a frente pública do trabalho; a operação administrativa possui acesso restrito.
+
 ## O que foi construído
 
 - Site institucional com formulários de contato e solicitação de cotação.

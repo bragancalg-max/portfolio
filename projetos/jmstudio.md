@@ -6,6 +6,10 @@
 
 Agendar um serviço parece simples, mas envolve disponibilidade, cadastro, confirmação, pagamento, atendimento e relacionamento posterior. O JM Studio reúne essa jornada em uma aplicação voltada tanto para clientes quanto para a administração.
 
+## Projeto online
+
+A experiência pública do estúdio está no ar em [sbjulianamartins.com.br](https://sbjulianamartins.com.br). Agenda, clientes e gestão interna seguem protegidos por autenticação.
+
 ## O que foi construído
 
 - Consulta de disponibilidade e agendamento online.
